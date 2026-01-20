@@ -1,0 +1,44 @@
+import "./Footer.css";
+
+function Footer() {
+  return (
+    <div className="footer">
+      <div className="footer-links">
+        <div>
+          <h4>Get to Know Us</h4>
+          <p>About Amazon</p>
+          <p>Careers</p>
+          <p>Press Releases</p>
+        </div>
+
+        <div>
+          <h4>Connect with Us</h4>
+          <p>Facebook</p>
+          <p>Twitter</p>
+          <p>Instagram</p>
+        </div>
+
+        <div>
+          <h4>Make Money with Us</h4>
+          <p>Sell on Amazon</p>
+          <p>Affiliate Program</p>
+          <p>Advertise Your Products</p>
+        </div>
+
+        <div>
+          <h4>Let Us Help You</h4>
+          <p>Your Account</p>
+          <p>Returns Centre</p>
+          <p>Help</p>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <div className="logo">Amazon</div>
+        <p>© 2026 Amazon Clone</p>
+      </div>
+    </div>
+  );
+}
+
+export default Footer;

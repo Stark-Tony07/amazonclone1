@@ -1,0 +1,12 @@
+.back-to-top {
+  background-color: #37475a;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-to-top:hover {
+  background-color: #485769;
+}
